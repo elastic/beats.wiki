@@ -66,6 +66,9 @@ A release tag is associated to a GitHub issue when that feature or enhancement i
 - P2 - important as other features depend on it
 - P3 - nice to have
 
+### Group multiple issues related to the same feature
+- Anyone in the team can create (temporarily) labels that start with `:`. For example `:Filtering` label can be used to tag all the issues related to the Generic filtering. 
+
 ## How to manage GitHub pull requests
 
 ### Select the category for which the pull request is opened for:
@@ -109,6 +112,5 @@ Not all pull requests need to have an issue associated in GitHub. In case there 
 
 ### How to manage documentation
 Let’s consider you have created a pull request to add a new feature and it contains also the documentation about how to configure the feature. To make sure Dede, our technical writer, is checking the documentation, you need to create a GitHub issue for that and associate the docs label together with the priority. The docs related issues are solved in order of their priority.  
-
 
 
