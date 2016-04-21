@@ -67,7 +67,7 @@ A release tag is associated to a GitHub issue when that feature or enhancement i
 - P3 - nice to have
 
 ### Group multiple issues related to the same feature
-Anyone in the team can create (temporarily) labels that start with `:`. For example `:Filtering` label can be used to tag all the issues related to the Generic filtering. 
+Anyone in the team can create (temporarily) labels that start with `:` and has the #000000 (white) color. For example `:Filtering` label can be used to tag all the issues related to the Generic filtering. 
 
 ## How to manage GitHub pull requests
 
