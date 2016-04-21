@@ -81,9 +81,9 @@ A release tag is associated to a GitHub issue when that feature or enhancement i
 Note: If an user opens a pull request to add a new module in Metricbeat, we need to set the labels: new module and Metricbeat.
 
 ### Set the status of a GitHub pull request:
-- Review - if the pull request is ready to be reviewed
-- In progress - if the pull request is in progress
-- Blocked - waits for other pull requests to be merged
+- review - if the pull request is ready to be reviewed
+- in progress - if the pull request is in progress
+- blocked - waits for other pull requests to be merged
 
 ### Manage the GitHub pull requests that require backport:
 - backport
