@@ -6,7 +6,7 @@ Release tags convention:
 - Should start with v followed by the release version, example: v5.0.0-alpha1 or v1.2.1
 - Should have the same color: #eeeeee
 
-Note: The labels are available only in the beats repository.
+> Note: The labels are available only in the beats repository.
 
 ##  How to manage GitHub issues:
 
@@ -78,7 +78,7 @@ A release tag is associated to a GitHub issue when that feature or enhancement i
 - new module - in addition you need to specify the beat
 - dashboards - in addition you need to specify the beat
 
-Note: If an user opens a pull request to add a new module in Metricbeat, we need to set the labels: new module and Metricbeat.
+> Note: If an user opens a pull request to add a new module in Metricbeat, we need to set the labels: `new module` and `metricbeat`.
 
 ### Set the status of a GitHub pull request:
 - review - if the pull request is ready to be reviewed
@@ -89,9 +89,9 @@ Note: If an user opens a pull request to add a new module in Metricbeat, we need
 - backport
 - needs backport
 
-After merging a pull request in master, you have the option to label it with needs backport and the release tag to specify that the pull request needs to be backported to another branch. 
+After merging a pull request in master, you have the option to label it with needs `backport` and the `release tag` to specify that the pull request needs to be backported to another branch. 
 
-The code with the actual backport should be included in a different pull request. This pull request should have the title “Backport of #xxxx”, the backport label and optionally the release tag. Additionally, the link to the backported pull request should be added.
+The code with the actual backport should be included in a different pull request. This pull request should have the title `Backport of #xxxx`, the `backport` label and optionally the `release tag`. Additionally, the link to the backported pull request should be added.
 
 ### Set the waiting status of the gitHub pull requests coming from community:
 - needs CLA - in case the user didn’t sign the CLA
