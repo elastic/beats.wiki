@@ -1,1 +1,1 @@
-Welcome to the beats wiki!
+Welcome to the Beats wiki!
