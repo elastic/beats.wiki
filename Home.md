@@ -1,1 +1,1 @@
-Welcome to the Beats wiki!
+Welcome to the Beats wiki! Hello from BugHunter 👍 
